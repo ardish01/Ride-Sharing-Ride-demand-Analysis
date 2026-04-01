@@ -1,0 +1,44 @@
+{
+  "name": "RideSharingTheme",
+  "foreground": "#1F2933",
+  "background": "#F7F9FC",
+  "tableAccent": "#0EA5A4",
+  "dataColors": [
+    "#0EA5A4",
+    "#2563EB",
+    "#F59E0B",
+    "#EF4444",
+    "#8B5CF6",
+    "#14B8A6",
+    "#F97316",
+    "#06B6D4"
+  ],
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "show": true,
+            "fontSize": 12,
+            "fontFamily": "Segoe UI Semibold",
+            "color": { "solid": { "color": "#111827" } }
+          }
+        ],
+        "labels": [
+          {
+            "color": { "solid": { "color": "#1F2933" } },
+            "fontSize": 10,
+            "fontFamily": "Segoe UI"
+          }
+        ],
+        "background": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

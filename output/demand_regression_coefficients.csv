@@ -1,0 +1,4 @@
+feature,coefficient
+intercept,256.5425595238096
+hour,-0.3475155279503017
+weekday_num,-0.7991071428571315

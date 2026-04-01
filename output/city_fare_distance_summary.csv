@@ -1,0 +1,7 @@
+city,trip_count,avg_fare,avg_distance_km
+Boston,7087,15.77,6.91
+San Francisco,7078,15.81,6.95
+Chicago,7022,15.73,6.89
+Los Angeles,6951,15.53,6.85
+New York,6948,15.86,6.94
+Seattle,6939,15.84,6.98

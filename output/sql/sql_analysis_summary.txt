@@ -1,0 +1,5 @@
+SQL Analysis Summary
+Database: C:\Users\aardi\Desktop\Ride Sharing Ride demand Analysis\data\uber_trips.db
+Total trips in SQL table: 42,025
+Average fare: $15.76
+Busiest hour (SQL): 00:00

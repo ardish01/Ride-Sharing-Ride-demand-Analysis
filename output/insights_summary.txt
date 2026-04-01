@@ -1,0 +1,8 @@
+Ride Sharing Demand and Fare Analysis - Key Insights
+Total cleaned trips: 42,025
+Peak demand hour: 0:00
+Busiest weekday: Wednesday
+Average fare: 15.76
+Average distance: 6.92 km
+Demand model RMSE: 10.908
+Demand model MAE: 6.929
